@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美图阁_高清壁纸下载_摄影师作品精选</title>
+<meta name="description" content="美图阁是专注高清摄影壁纸与视觉素材的平台，收录人像、风光、城市、静物等主题作品，支持在线浏览、收藏与下载，为设计师和内容创作者提供灵感。">
+<meta name="keywords" content="美图阁,高清壁纸,摄影作品,视觉素材,图片下载,摄影精选">
+<meta name="author" content="美图阁">
+<meta name="theme-color" content="#12324f">
+<link rel="canonical" href="https://www.meituguo.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "美图阁",
+  "alternateName": "美图阁高清视觉平台",
+  "url": "https://www.meituguo.example/",
+  "description": "美图阁汇聚高清摄影壁纸与视觉素材，提供人像、风光、城市、静物等主题作品的浏览、收藏与下载服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "美图阁",
+    "url": "https://www.meituguo.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --deep:#12324f;
+  --deep-2:#0d2438;
+  --teal:#1c7f86;
+  --coral:#e0663c;
+  --gold:#e6a13c;
+  --ink:#1b2430;
+  --body:#3d4b5c;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,50,79,.10);
+  --shadow-lg:0 18px 44px rgba(18,50,79,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--body);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal);text-decoration:none}
+a:hover,a:focus{color:var(--coral);text-decoration:underline}
+button{font-family:inherit}
+h1,h2,h3{color:var(--ink);line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(18,50,79,.96);
+  backdrop-filter:blur(8px);
+  color:#eaf1f7;
+  box-shadow:0 4px 18px rgba(9,26,42,.28);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:2px;
+  color:#fff;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:#fff}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--teal),var(--gold));
+  display:grid;place-items:center;font-size:.95rem;color:#08222f;font-weight:900;
+  box-shadow:0 0 0 2px rgba(255,255,255,.14) inset;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:9px;padding:.35rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.nav-toggle:focus{outline:2px solid var(--gold);outline-offset:2px}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .82rem;border-radius:9px;
+  color:#dbe7f1;font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus{
+  background:rgba(255,255,255,.13);color:#fff;text-decoration:none;
+  outline:none;
+}
+.main-nav a.active{background:var(--teal);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 12% -10%,rgba(28,127,134,.55),transparent 62%),
+    radial-gradient(760px 420px at 92% 0%,rgba(224,102,60,.45),transparent 60%),
+    linear-gradient(160deg,var(--deep) 0%,var(--deep-2) 100%);
+  color:#e8f1f7;padding:4.2rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:52px 52px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.7rem}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  padding:.22rem .8rem;border-radius:999px;
+  background:rgba(230,161,60,.2);color:#ffd79a;border:1px solid rgba(230,161,60,.5);
+  margin-bottom:1rem;
+}
+.hero p{color:#c9dbe9;font-size:1.02rem;max-width:34em}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin:1.6rem 0 1.8rem}
+.hero-stats dt{font-size:1.55rem;font-weight:800;color:#ffd79a}
+.hero-stats dd{margin:0;font-size:.86rem;color:#a9c2d5;letter-spacing:.5px}
+.hero-stats div{min-width:88px}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--coral);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#f2774d;color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,102,60,.4);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero-collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:.7rem}
+.hero-collage figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.hero-collage figure:nth-child(1){grid-row:span 2}
+.hero-collage img{width:100%;height:100%;object-fit:cover;min-height:130px;transition:transform .5s ease}
+.hero-collage figure:hover img{transform:scale(1.07)}
+.hero-collage figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.5rem .7rem;font-size:.78rem;color:#fff;
+  background:linear-gradient(transparent,rgba(6,24,38,.82));
+}
+
+/* ---------- Section base ---------- */
+section{padding:3.4rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .tag{
+  font-size:.8rem;letter-spacing:2px;color:var(--teal);font-weight:700;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head p{margin-bottom:0}
+.bg-white{background:var(--white)}
+.bg-deep{background:var(--deep);color:#d3e2ee}
+.bg-deep h2,.bg-deep h3{color:#fff}
+.bg-deep .section-head p{color:#b6cade}
+.bg-deep .section-head .tag{color:#ffd79a}
+.bg-deep a{color:#ffd79a}
+
+/* ---------- Feature cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c2d6e5}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  font-size:1.25rem;margin-bottom:.8rem;
+  background:linear-gradient(135deg,rgba(28,127,134,.16),rgba(230,161,60,.22));
+  color:var(--deep);
+}
+.card h3{margin-bottom:.45rem}
+.card p{font-size:.94rem;margin-bottom:0}
+
+/* ---------- Filter + gallery ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.5rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--body);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.chip.active{background:var(--deep);border-color:var(--deep);color:#fff;font-weight:600}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem}
+.search-box input{
+  border:none;outline:none;font-size:.92rem;width:12rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--teal);color:#fff;border-radius:999px;
+  padding:.35rem .95rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:#166a70}
+.filter-note{font-size:.85rem;color:#6b7d8f;margin:-.9rem 0 1.2rem}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.shot{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.shot:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.shot .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#dfe8ef}
+.shot .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.shot:hover .thumb img{transform:scale(1.08)}
+.shot .badge{
+  position:absolute;top:.65rem;left:.65rem;font-size:.74rem;letter-spacing:.6px;
+  background:rgba(18,50,79,.82);color:#fff;padding:.18rem .6rem;border-radius:999px;
+}
+.shot-body{padding:.9rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.shot-body h3{font-size:1.02rem;margin:0}
+.shot-body p{font-size:.86rem;margin:0;color:#5b6b7c}
+.shot-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#7b8a99;margin-top:auto}
+.shot-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.act{
+  border:1px solid var(--line);background:#fbfdff;border-radius:8px;
+  font-size:.8rem;padding:.32rem .7rem;color:#4a5b6c;cursor:pointer;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--coral);color:var(--coral)}
+.act:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.act.liked{background:#fdeee8;border-color:var(--coral);color:var(--coral);font-weight:700}
+.act.saved{background:#e8f4f5;border-color:var(--teal);color:var(--teal);font-weight:700}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);color:#7b8a99;background:#fff;
+}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{
+  position:relative;padding:0 0 1.7rem 2.2rem;border-left:2px solid rgba(255,255,255,.18);
+  margin-left:.5rem;
+}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.35rem;width:12px;height:12px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 4px rgba(230,161,60,.22);
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.02rem}
+.timeline .date{font-size:.8rem;color:#ffd79a;letter-spacing:.6px;font-weight:700}
+.timeline p{margin:.3rem 0 0;font-size:.92rem;color:#b6cade}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;font-size:.95rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--teal);font-weight:800;
+}
+.bg-deep .checklist li::before{color:var(--gold)}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:820px}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;box-shadow:0 4px 14px rgba(18,50,79,.06);overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--teal);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.faq .faq-body{padding:0 1.1rem 1.05rem;font-size:.93rem;color:#54657a}
+
+/* ---------- Newsletter / CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--teal),#14606b 55%,var(--deep));
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#cfe6ea;margin-bottom:0}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input[type=email]{
+  flex:1;min-width:200px;border:none;border-radius:10px;padding:.75rem 1rem;
+  font-size:.95rem;color:var(--ink);
+}
+.cta input[type=email]:focus{outline:3px solid var(--gold);outline-offset:1px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--deep-2);color:#a9c2d5;padding:2.8rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#a9c2d5}
+.site-footer a:hover{color:#ffd79a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8ba7bd;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--teal);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:#166a70}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-collage{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr}
+  .hero-collage figure:nth-child(1){grid-row:span 1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta{grid-template-columns:1fr;padding:2rem 1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(13,36,56,.98);display:none;padding:.6rem 0 .9rem;
+    box-shadow:0 12px 26px rgba(9,26,42,.4);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:0 5%}
+  .main-nav a{padding:.65rem .8rem}
+  .header-inner{flex-wrap:wrap;padding:.6rem 0}
+  section{padding:2.4rem 0}
+  .grid-3{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-collage{grid-template-columns:repeat(2,1fr)}
+  .hero-collage figure:nth-child(1){grid-column:span 2}
+  .search-box{width:100%}
+  .search-box input{width:100%;flex:1}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="美图阁 首页">
+      <span class="mark" aria-hidden="true">美</span>美图阁
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#feature">平台特色</a></li>
+        <li><a href="#gallery">壁纸精选</a></li>
+        <li><a href="#story">创作者故事</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">高清视觉 · 每日更新</span>
+        <h1>美图阁，让每一张高清壁纸都值得收藏</h1>
+        <p>美图阁是一个专注摄影壁纸与视觉素材的在线图库。这里收录人像、风光、城市、静物等主题的高清摄影作品，既适合用作桌面屏保与手机锁屏，也能为设计师、自媒体创作者提供构图与色彩灵感。平台以每日更新的策展方式，把真正耐看的画面筛选出来，让找图变成一件轻松又愉快的事。</p>
+        <dl class="hero-stats">
+          <div><dt>8600+</dt><dd>收录作品</dd></div>
+          <div><dt>320</dt><dd>签约摄影师</dd></div>
+          <div><dt>12</dt><dd>主题频道</dd></div>
+          <div><dt>每日</dt><dd>精选更新</dd></div>
+        </dl>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#gallery">浏览壁纸精选</a>
+          <a class="btn btn-ghost" href="#feature">了解美图阁特色</a>
+        </div>
+      </div>
+      <div class="hero-collage" aria-label="美图阁热门摄影作品拼贴">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=60" alt="清晨薄雾笼罩的森林，是美图阁风光频道的热门高清壁纸" loading="lazy">
+          <figcaption>风光 · 晨雾森林</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=520&q=60" alt="城市天际线夜景摄影作品，收录于美图阁城市频道" loading="lazy">
+          <figcaption>城市 · 夜色天际</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=520&q=60" alt="山谷与湖泊的自然风光壁纸，美图阁精选推荐" loading="lazy">
+          <figcaption>自然 · 山谷湖泊</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">平台特色</span>
+        <h2>为什么越来越多创作者选择美图阁</h2>
+        <p>美图阁不止是一个图片仓库，更像一座由摄影师与策展人共同维护的视觉展厅。我们把画质、授权说明和信息完整度放在首位，力求每一张上架的摄影作品都经得起放大细看。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>高清原片标准</h3>
+          <p>美图阁的壁纸全部按高分辨率标准化处理，桌面端可直接匹配常见显示器比例，手机端提供竖屏裁切版本。上传环节会过滤压缩过度的图片，避免放大后出现明显噪点与锯齿。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>摄影信息完整</h3>
+          <p>每张作品页都标注拍摄地、器材类型、光线条件与创作者手记。这些细节看似琐碎，却能帮助使用者判断画面的情绪基调，也为学习摄影构图的人提供一份可对比的参考样本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◷</div>
+          <h3>每日策展更新</h3>
+          <p>美图阁编辑团队每天挑选一批主题作品，围绕季节、节庆与城市生活做小规模策展。与其在无边际的图海中漫游，不如跟着一条清晰的推荐线索，往往更容易遇到合眼缘的那一张。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☑</div>
+          <h3>授权说明清晰</h3>
+          <p>个人使用与商业使用分别标注，避免误用。美图阁希望把授权这件事讲明白：哪些作品可以用于个人屏保与桌面装饰，哪些需要联系创作者获得额外许可，都在作品页给出明确提示。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">♡</div>
+          <h3>收藏与灵感夹</h3>
+          <p>遇到喜欢的画面可以一键收藏，建立属于自己的灵感夹。设计项目赶稿时，打开灵感夹就能快速回顾配色、光影与构图，比反复搜索更节省时间，也更容易保持视觉风格统一。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>移动端轻快体验</h3>
+          <p>美图阁采用响应式布局，手机与平板同样流畅。图片按需加载，滑动浏览时不卡顿；列表与筛选都能单手操作，通勤路上也能轻松翻完一组新上架的高清壁纸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">壁纸精选</span>
+        <h2>美图阁本期精选：可以按主题筛选的摄影壁纸</h2>
+        <p>下面这组作品覆盖风光、人像、城市与静物四个方向。点击标签可以快速筛选，也可以输入关键词搜索标题与说明。喜欢就点个赞或者收藏，你的反馈会成为美图阁下次策展的重要参考。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按主题筛选壁纸">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="风光">风光</button>
+          <button class="chip" data-filter="人像">人像</button>
+          <button class="chip" data-filter="城市">城市</button>
+          <button class="chip" data-filter="静物">静物</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索壁纸标题或关键词" aria-label="搜索壁纸标题或关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部主题的精选作品。</p>
+
+      <div class="gallery" id="galleryGrid">
+
+        <article class="shot" data-cat="风光" data-title="雪线之上的日出 风光 山野 壁纸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=60" alt="雪线之上的日出摄影作品，美图阁风光频道推荐高清壁纸" loading="lazy">
+            <span class="badge">风光</span>
+          </div>
+          <div class="shot-body">
+            <h3>雪线之上的日出</h3>
+            <p>冷蓝山体与暖金晨光形成强烈对比，适合作为宽屏桌面壁纸。</p>
+            <div class="shot-meta"><span>4K 横屏</span><span>·</span><span>拍摄于高原</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">128</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="人像" data-title="午后窗边 人像 光影 摄影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=60" alt="午后窗边柔和侧光人像摄影，美图阁人像频道作品" loading="lazy">
+            <span class="badge">人像</span>
+          </div>
+          <div class="shot-body">
+            <h3>午后窗边的轮廓光</h3>
+            <p>自然侧光勾勒面部轮廓，暖调肤质与浅景深背景彼此衬托。</p>
+            <div class="shot-meta"><span>竖屏</span><span>·</span><span>自然光</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">96</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="城市" data-title="雨夜霓虹街道 城市 夜景 壁纸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=60" alt="雨夜霓虹街道城市摄影，美图阁城市频道高清壁纸" loading="lazy">
+            <span class="badge">城市</span>
+          </div>
+          <div class="shot-body">
+            <h3>雨夜霓虹街道</h3>
+            <p>湿地面反射招牌光斑，长曝光带来流动车轨与电影感色调。</p>
+            <div class="shot-meta"><span>2K 横屏</span><span>·</span><span>长曝光</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">143</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="静物" data-title="桌面早餐 静物 生活 摄影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=60" alt="清晨桌面咖啡与早餐静物摄影，美图阁静物频道作品" loading="lazy">
+            <span class="badge">静物</span>
+          </div>
+          <div class="shot-body">
+            <h3>清晨桌面的咖啡与面包</h3>
+            <p>俯拍构图，浅色木纹背景搭配陶杯与麦香，画面安静克制。</p>
+            <div class="shot-meta"><span>1:1 方图</span><span>·</span><span>俯拍</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">75</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="风光" data-title="海岸礁石 风光 海浪 壁纸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?auto=format&fit=crop&w=700&q=60" alt="海岸礁石与海浪的慢门风光摄影，美图阁高清壁纸" loading="lazy">
+            <span class="badge">风光</span>
+          </div>
+          <div class="shot-body">
+            <h3>海岸礁石与白色浪花</h3>
+            <p>慢门把海浪拍成丝绒质感，深灰礁石与冷白水面形成层次。</p>
+            <div class="shot-meta"><span>4K 横屏</span><span>·</span><span>慢门</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">112</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="人像" data-title="街头旅人 人像 纪实 摄影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502791451862-7bd8c1df43a7?auto=format&fit=crop&w=700&q=60" alt="街头旅人纪实人像摄影，美图阁人像频道精选" loading="lazy">
+            <span class="badge">人像</span>
+          </div>
+          <div class="shot-body">
+            <h3>街头行走的旅人</h3>
+            <p>抓拍步态瞬间，环境色块成为天然背景，故事感比摆拍更动人。</p>
+            <div class="shot-meta"><span>竖屏</span><span>·</span><span>纪实</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">88</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="城市" data-title="老城屋顶 城市 建筑 壁纸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=60" alt="老城屋顶与远处天际线的城市建筑摄影，美图阁作品" loading="lazy">
+            <span class="badge">城市</span>
+          </div>
+          <div class="shot-body">
+            <h3>老城屋顶与远处天际线</h3>
+            <p>层叠屋顶引导视线通向远方高楼，暖橙夕照赋予画面时间感。</p>
+            <div class="shot-meta"><span>2K 横屏</span><span>·</span><span>俯视</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">131</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="静物" data-title="玻璃花瓶 静物 极简 摄影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=60" alt="窗边玻璃花瓶静物摄影，美图阁极简风格壁纸" loading="lazy">
+            <span class="badge">静物</span>
+          </div>
+          <div class="shot-body">
+            <h3>窗边的玻璃花瓶</h3>
+            <p>透光玻璃折射出柔和的影子线条，极简布景适合做屏保与封面。</p>
+            <div class="shot-meta"><span>4:3</span><span>·</span><span>逆光</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">64</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="风光" data-title="云海梯田 风光 晨光 壁纸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=60" alt="山间云海与层层梯田的自然风光壁纸，美图阁推荐" loading="lazy">
+            <span class="badge">风光</span>
+          </div>
+          <div class="shot-body">
+            <h3>山间云海与层叠梯田</h3>
+            <p>金色晨光穿过云隙，梯田曲线在薄雾中若隐若现，层次丰富。</p>
+            <div class="shot-meta"><span>4K 横屏</span><span>·</span><span>高机位</span></div>
+            <div class="shot-actions">
+              <button class="act like" type="button">赞 <span class="num">157</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="bg-deep">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">创作者故事</span>
+        <h2>美图阁与他们一起，把日常拍成风景</h2>
+        <p>在美图阁，创作者不是匿名的上传者。我们愿意花时间讲清楚每位摄影师在按下快门时看到了什么，也想把这些经验传递给正在学习摄影的新人。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一个月走过八座小城的城市摄影师</h3>
+          <p>林屿是美图阁城市频道的常驻创作者。她喜欢在清晨六点的老巷里等待第一缕斜光，也习惯在雨后去找积水里的倒影。她说，城市摄影最难的不是找到好看的角度，而是耐心地等一切恰好发生：行人走进画面，招牌刚好亮起，光线温柔地停在墙面。</p>
+          <p>她上传到美图阁的作品大多保留了完整的拍摄手记，标注了具体时段与天气条件。这些信息被很多读者当作拍摄计划参考，也有人因此开始认真地观察自己生活的街区。</p>
+          <ul class="checklist">
+            <li>每月固定更新一组城市主题壁纸，保持系列感</li>
+            <li>分享构图取舍与后期思路，而非只给成片</li>
+            <li>作品页附带时段建议，方便读者复拍练习</li>
+          </ul>
+        </div>
+        <div>
+          <h3>近期平台动态</h3>
+          <ul class="timeline">
+            <li>
+              <span class="date">2026年11月28日</span>
+              <h3>冬季主题专题上线</h3>
+              <p>美图阁推出“冬日光影”专题，收录雪景、暖阳与室内静物共四十余组作品，支持按色温筛选。</p>
+            </li>
+            <li>
+              <span class="date">2026年11月16日</span>
+              <h3>竖屏壁纸专区扩容</h3>
+              <p>手机端竖屏壁纸新增三种常见分辨率，下载前可预览裁切效果，避免主体被裁掉。</p>
+            </li>
+            <li>
+              <span class="date">2026年10月30日</span>
+              <h3>创作者手记栏目开启</h3>
+              <p>摄影师可在作品页发布拍摄手记，说明构图思路与器材搭配，读者可在评论区提问交流。</p>
+            </li>
+            <li>
+              <span class="date">2026年10月12日</span>
+              <h3>图库检索速度优化</h3>
+              <p>美图阁重构了标签体系，热门主题与细分标签分层展示，筛选结果更贴近使用者的实际需求。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">使用指南</span>
+        <h2>如何在美图阁高效找到你想要的壁纸</h2>
+        <p>选对方法，找图效率能提升很多。下面几步是美图阁编辑团队总结出的常用路径，无论是设置桌面屏保，还是为项目寻找配色参考，都可以照着试一遍。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>先定用途再定尺寸</h3>
+          <p>桌面壁纸优先选择横屏高分辨率作品，手机锁屏建议筛选竖屏版本。美图阁在作品缩略图上直接标注了比例与分辨率，浏览时一目了然，省去逐张点开的麻烦。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>用主题标签缩小范围</h3>
+          <p>风光、人像、城市、静物是美图阁的四个主频道，每个频道下还有季节、光线、色调等细分标签。组合两三个标签往往比输入长句更快命中目标，检索结果也更精准。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>借助收藏夹积累灵感</h3>
+          <p>浏览时随手收藏，等同于慢慢搭建自己的视觉资料库。项目开始时翻看收藏夹，能快速确认想要的色调倾向，避免在不同风格之间反复摇摆，也方便团队共享选图结果。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">④</div>
+          <h3>留意创作者手记</h3>
+          <p>想提升拍摄水平，可以重点阅读美图阁作品页的手记部分。许多创作者会记录光圈、时段和等待时机，这些经验比参数罗列更有参考价值，也更容易迁移到自己的拍摄中。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⑤</div>
+          <h3>下载前确认授权范围</h3>
+          <p>个人屏保与桌面装饰通常可以直接下载使用；若用于商业发布或印刷，请先在美图阁作品页查看授权说明。平台会把个人用途与商业用途分开标注，减少沟通成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⑥</div>
+          <h3>定期回访专题页面</h3>
+          <p>美图阁的专题会随季节和节庆更新，常回访能发现新收录的系列作品。专题页的作品往往围绕同一视觉线索展开，适合一次性收集成组素材，保持画面风格一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于美图阁，你可能还想知道</h2>
+        <p>以下是使用美图阁时被问得最多的几个问题，如果你还有疑问，可以通过页面底部的联系方式告诉我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>美图阁的壁纸可以自由下载吗？</summary>
+          <div class="faq-body">可以。美图阁的大多数高清壁纸支持个人直接下载，用于桌面屏保、手机锁屏与个人装饰。若涉及商业发布、印刷或其他公共展示场景，请先在作品页查看授权标注，必要时联系创作者获取许可。</div>
+        </details>
+        <details>
+          <summary>为什么有的作品标注“仅供展示”？</summary>
+          <div class="faq-body">部分作品因创作者个人意愿或特殊拍摄条件，仅支持在美图阁站内浏览与收藏，不开放下载。这类作品会在缩略图和详情页明确标注，便于大家提前判断。</div>
+        </details>
+        <details>
+          <summary>如何成为美图阁的签约创作者？</summary>
+          <div class="faq-body">美图阁欢迎风格稳定、持续更新的摄影师加入。你可以通过底部的投稿邮箱发送个人作品集与更新计划，团队会在收到后进行评估，并就授权方式与分成规则做进一步沟通。</div>
+        </details>
+        <details>
+          <summary>收藏的内容会保存多久？</summary>
+          <div class="faq-body">收藏夹与浏览器本地记录关联，清除缓存后可能失效。建议重要素材及时下载或整理成清单备份。美图阁也在规划账号体系，后续登录后收藏将同步保存。</div>
+        </details>
+        <details>
+          <summary>我可以用美图阁的作品做设计参考吗？</summary>
+          <div class="faq-body">用作学习构图、配色与光影分析的参考当然没问题。若要将画面元素直接用于成品设计并对外发布，则属于商业使用范畴，需要按作品页提示获得相应授权。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅美图阁每周精选</h2>
+          <p>填写邮箱，每周收到一期由编辑团队整理的主题壁纸合集，包含新上架作品、创作者手记与拍摄小贴士。不打扰，可随时退订。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱">
+          <button class="btn btn-primary" type="submit">订阅精选</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>美图阁</h3>
+        <p>美图阁是专注高清摄影壁纸与视觉素材的在线图库，用策展的方式整理人像、风光、城市、静物等主题作品，为日常屏幕与创作项目提供耐看的画面。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#gallery">壁纸精选</a></li>
+          <li><a href="#story">创作者故事</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题频道</h3>
+        <ul>
+          <li><a href="#gallery">风光壁纸</a></li>
+          <li><a href="#gallery">人像摄影</a></li>
+          <li><a href="#gallery">城市夜景</a></li>
+          <li><a href="#gallery">静物素材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="mailto:hello@meituguo.example">hello@meituguo.example</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美图阁 · 高清壁纸与视觉素材平台</span>
+      <span>图片用于内容展示，版权归各创作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mainNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks=mainNav?Array.prototype.slice.call(mainNav.querySelectorAll('a')):[];
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current=null;
+    navLinks.forEach(function(a){
+      var id=a.getAttribute('href');
+      if(!id||id.charAt(0)!=='#')return;
+      var el=document.querySelector(id);
+      if(el&&el.offsetTop<=pos){current=a;}
+    });
+    if(current){
+      navLinks.forEach(function(a){a.classList.remove('active');});
+      current.classList.add('active');
+    }
+    var top=document.getElementById('toTop');
+    if(window.scrollY>420){top.classList.add('show');}else{top.classList.remove('show');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 标签筛选 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var shots=Array.prototype.slice.call(document.querySelectorAll('.shot'));
+  var filterNote=document.getElementById('filterNote');
+  var grid=document.getElementById('galleryGrid');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var keyword=(document.getElementById('searchInput').value||'').trim().toLowerCase();
+    var visible=0;
+    shots.forEach(function(shot){
+      var cat=shot.getAttribute('data-cat');
+      var title=(shot.getAttribute('data-title')||'').toLowerCase();
+      var catOk=(currentFilter==='all')||(cat===currentFilter);
+      var kwOk=!keyword||title.indexOf(keyword)>-1;
+      var show=catOk&&kwOk;
+      shot.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var empty=grid.querySelector('.empty-note');
+    if(visible===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='empty-note';
+        empty.textContent='没有找到匹配的壁纸，换个关键词或切换主题标签试试。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+    var label=currentFilter==='all'?'全部主题':currentFilter;
+    if(keyword){
+      filterNote.textContent='主题：'+label+'　关键词：“'+keyword+'”　共 '+visible+' 张作品。';
+    }else{
+      filterNote.textContent='当前显示'+label+'的精选作品，共 '+visible+' 张。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    showToast('已按关键词筛选美图阁作品');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent=n-1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        num.textContent=n+1;
+        showToast('感谢点赞，已加入喜欢列表');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='收藏';
+        showToast('已从灵感夹移除');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='已收藏';
+        showToast('已加入美图阁灵感夹');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，下周精选将发送至你的邮箱');
+    subForm.reset();
+  });
+})();
+</script>
+</body>
+</html>
