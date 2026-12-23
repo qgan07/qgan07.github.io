@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lulu999黑料_网络传闻鉴别档案_吃瓜资讯观察</title>
+<meta name="description" content="lulu999黑料专题档案：梳理网络传闻的时间线、来源标注与核实进度，提供吃瓜资讯鉴别方法与理性阅读指引，帮助网友分辨真假消息。">
+<meta name="keywords" content="lulu999黑料,网络传闻,吃瓜资讯,信息鉴别,传闻时间线">
+<link rel="canonical" href="https://example.com/lulu999-heiliao">
+<meta property="og:title" content="lulu999黑料_网络传闻鉴别档案_吃瓜资讯观察">
+<meta property="og:description" content="lulu999黑料专题档案：传闻时间线、来源标注与核实进度，理性看待吃瓜资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f7a;
+  --brand-dark:#134b53;
+  --brand-soft:#e3f1f2;
+  --accent:#e07a3f;
+  --accent-soft:#fdeee3;
+  --ink:#1b2a2e;
+  --ink-2:#40565c;
+  --ink-3:#71878d;
+  --line:#d7e3e5;
+  --bg:#f6fafa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,75,83,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.3;color:var(--brand-dark)}
+.wrap{width:min(1180px,92%);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(246,250,250,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;min-height:64px;position:relative;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  padding:.2rem .5rem;border-radius:8px;
+}
+.logo span{color:var(--accent)}
+nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex:1;justify-content:center;
+}
+nav a{
+  display:block;padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;font-size:.95rem;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav a.active{background:var(--brand-soft);color:var(--brand-dark)}
+.burger{
+  display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative;transition:.25s}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.25s;
+}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger.open span{background:transparent}
+.burger.open span::before{top:0;transform:rotate(45deg)}
+.burger.open span::after{top:0;transform:rotate(-45deg)}
+.searchbox{
+  display:flex;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.25rem .25rem .25rem .8rem;gap:.3rem;
+}
+.searchbox input{
+  border:0;background:transparent;font:inherit;width:8.5rem;padding:.3rem 0;color:var(--ink);
+}
+.searchbox input:focus{outline:none}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;
+  cursor:pointer;font-weight:600;font-size:.9rem;transition:background .2s;
+}
+.searchbox button:hover{background:var(--brand-dark)}
+
+/* HERO */
+.hero{
+  background:linear-gradient(135deg,#0f4f59 0%,#1f6f7a 55%,#2d8b95 100%);
+  color:#e9f6f7;padding:clamp(2.5rem,6vw,4.6rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-6rem;top:-6rem;width:22rem;height:22rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,122,63,.35),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(1.7rem,1.1rem + 2.6vw,2.7rem);margin:.2rem 0 .9rem}
+.hero p{color:#cfe6e8;margin:0 0 1.4rem;max-width:38em}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:999px;font-weight:700;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9662f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,122,63,.35);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-art{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);
+  padding:1rem;display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;
+}
+.hero-art .mini{background:rgba(255,255,255,.1);border-radius:10px;padding:.7rem;font-size:.82rem;color:#d8eef0}
+.hero-art .mini b{display:block;font-size:1.25rem;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1.6rem}
+.stats div{background:rgba(255,255,255,.1);border-radius:10px;padding:.6rem .8rem;font-size:.8rem;color:#cfe6e8}
+.stats strong{display:block;color:#fff;font-size:1.15rem}
+
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,1rem + 1.4vw,2rem);margin:.2rem 0 .6rem}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+.lead{color:var(--ink-2)}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(19,75,83,.13)}
+.card figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  display:inline-block;background:var(--accent-soft);color:#9c4a1c;font-size:.75rem;font-weight:700;
+  padding:.12rem .6rem;border-radius:999px;width:fit-content;
+}
+.card h3{font-size:1.08rem;margin:0}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-meta{display:flex;gap:.5rem;align-items:center;margin-top:auto;font-size:.82rem;color:var(--ink-3);flex-wrap:wrap}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.22rem .62rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#9c4a1c;font-weight:700}
+.fav-btn{
+  border:1px dashed var(--line);background:#fff;color:var(--ink-3);border-radius:999px;
+  padding:.22rem .62rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.fav-btn.faved{background:var(--brand-soft);border-style:solid;border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+
+/* timeline */
+.timeline{position:relative;border-left:3px solid var(--brand-soft);margin-left:.6rem;padding-left:1.6rem}
+.timeline li{list-style:none;margin:0 0 1.5rem;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:calc(-1.6rem - 9px);top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1.02rem}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;display:block;margin-bottom:.15rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.filter{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .95rem;font-size:.87rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.filter:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--ink-3);font-size:.92rem;padding:1rem 0}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;font:inherit;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* quote / note */
+.note{
+  background:var(--brand-soft);border-left:6px solid var(--brand);border-radius:10px;
+  padding:1.1rem 1.3rem;color:var(--brand-dark);font-weight:600;
+}
+.note p{margin:.3rem 0}
+
+/* comment */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment-box textarea{
+  width:100%;min-height:5.2rem;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font:inherit;resize:vertical;color:var(--ink);background:#fbfdfd;
+}
+.comment-box textarea:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.comment-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.7rem;align-items:center}
+.comment-list{margin-top:1rem;display:flex;flex-direction:column;gap:.7rem}
+.comment{background:#f1f8f8;border-radius:10px;padding:.7rem .9rem;font-size:.92rem}
+.comment b{color:var(--brand-dark)}
+.comment time{color:var(--ink-3);font-size:.78rem;margin-left:.4rem}
+
+/* footer */
+footer.site{
+  background:#0f3d45;color:#bcd8db;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4rem;font-size:.9rem}
+footer a{color:#bcd8db}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#134b53;color:#fff;
+  padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;box-shadow:0 8px 18px rgba(19,75,83,.3);
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(15,61,69,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:120;
+}
+.modal.show{display:flex}
+.modal-panel{
+  background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;padding:1.5rem;position:relative;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);max-height:88vh;overflow:auto;
+}
+.modal-panel h3{margin:0 0 .6rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:var(--ink-3);
+}
+.modal-panel p{color:var(--ink-2);font-size:.93rem}
+.modal-panel ul{padding-left:1.1rem;color:var(--ink-2);font-size:.9rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid var(--line);
+    border-radius:12px;box-shadow:var(--shadow);padding:.5rem;display:none;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.15rem}
+  nav a{border-radius:8px}
+  .searchbox{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .copy{flex-direction:column}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">lulu999<span>黑料</span></a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">专题导读</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#cases">传闻卡片</a></li>
+        <li><a href="#verify">鉴别方法</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">网友讨论</a></li>
+      </ul>
+    </nav>
+    <div class="searchbox">
+      <input type="search" id="searchInput" placeholder="筛选传闻卡片" aria-label="筛选传闻卡片">
+      <button type="button" id="searchBtn">筛选</button>
+    </div>
+    <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">网络传闻鉴别 · 专题档案</span>
+        <h1>lulu999黑料：把吃瓜资讯放回证据链里看</h1>
+        <p>围绕 lulu999黑料 的各类传闻在社交平台反复流传，标题耸动、来源模糊。本专题以时间线、来源标注与核实进度三个维度整理公开信息，帮助读者在转发之前多停留十秒，分清已证实、待核实与无法追溯的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">查看传闻时间线</a>
+          <a class="btn btn-ghost" href="#verify">学习鉴别方法</a>
+        </div>
+        <div class="stats">
+          <div><strong>18</strong>条整理线索</div>
+          <div><strong>6</strong>类来源标记</div>
+          <div><strong>4</strong>步核实流程</div>
+          <div><strong>2026</strong>持续更新中</div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="mini"><b>已证实</b>有公开信源支撑</div>
+        <div class="mini"><b>待核实</b>缺乏原始记录</div>
+        <div class="mini"><b>拼接稿</b>多图混用易误导</div>
+        <div class="mini"><b>营销号</b>流量导向易夸大</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About the Dossier</span>
+        <h2>为什么要把 lulu999黑料 当作档案来做</h2>
+        <p class="lead">「黑料」二字自带放大效应，越猎奇越容易被截图传播，而传播链条一旦拉长，原始出处往往第一手就丢失了。档案化整理的意义，是让每条传闻都留下可回查的坐标。</p>
+      </div>
+      <div class="grid-2">
+        <div class="note">
+          <p>本专题不提供未经核实的指控性内容，只记录公开讨论中出现过的说法，并标注其可信程度与待补证据。</p>
+          <p>阅读 lulu999黑料 相关词条时，重点看三件事：谁最先说、说了什么、有没有能独立验证的痕迹。</p>
+        </div>
+        <div class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/lulu999-archive/900/506" alt="lulu999黑料专题档案整理现场的资料卡片与来源标注记录" loading="lazy" width="900" height="506">
+          </figure>
+          <div class="card-body">
+            <span class="tag">导读</span>
+            <h3>档案化的三个原则</h3>
+            <p>第一，保留原始表述，不提炼成更刺激的标题；第二，给每条线索标时间与来源；第三，允许结论为空，承认暂时查不到，而不是用猜测填空。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>lulu999黑料 传闻时间线</h2>
+        <p class="lead">按传播顺序排列，越靠前的条目越接近原始出处。点击卡片下方按钮可反馈你的看法，帮助后续更新排序。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>词条首次集中出现</h3>
+          <p>多个社交账号在同一天发布内容高度相似的短帖，用词几乎一致，缺少原始截图与时间戳，属于典型的批量分发特征。目前标记为「待核实」。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>旧图被重新配上新标题</h3>
+          <p>讨论中出现一批与 lulu999黑料 相关的配图，经比对是数年前的其他场合照片，被裁剪后重新配文。此类内容流量高但可信度极低，建议直接忽略。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>营销号开始二次加工</h3>
+          <p>部分账号把多条互相矛盾的说法拼成一篇长文，用「据知情人士」串联，形成看似完整实则无法追源的叙述。档案中单独归入「拼接稿」类别。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>理性讨论开始出现</h3>
+          <p>有网友逐条比对时间线，指出多处矛盾，并呼吁停止转发未证实内容。这类求证贴的传播量通常远低于原帖，但参考价值最高。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Rumor Cards</span>
+        <h2>传闻卡片：按来源类型筛选</h2>
+        <p class="lead">每条卡片记录一类在 lulu999黑料 讨论中反复出现的说法类型，附可信度判断依据。可用上方标签或搜索框进行前端筛选。</p>
+      </div>
+      <div class="filters" role="group" aria-label="按类型筛选">
+        <button class="filter active" data-cat="all">全部</button>
+        <button class="filter" data-cat="待核实">待核实</button>
+        <button class="filter" data-cat="拼接稿">拼接稿</button>
+        <button class="filter" data-cat="营销号">营销号</button>
+        <button class="filter" data-cat="旧图翻新">旧图翻新</button>
+      </div>
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="待核实" data-text="批量分发 短帖 缺少时间戳 最早上游 待核实">
+          <figure><img src="https://picsum.photos/seed/lulu999-a/700/394" alt="lulu999黑料待核实短帖的批量分发特征对比示意图" loading="lazy" width="700" height="394"></figure>
+          <div class="card-body">
+            <span class="tag">待核实</span>
+            <h3>批量分发的短帖</h3>
+            <p>同一天、同一文案、不同账号，缺少原始截图与上传时间。判断要点：看是否有可回溯的第一手记录。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="86">👍 86</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="拼接稿" data-text="长文 知情人士 逻辑跳跃 拼接稿 来源不可追溯">
+          <figure><img src="https://picsum.photos/seed/lulu999-b/700/394" alt="lulu999黑料拼接稿中多条矛盾说法并列的截图示意" loading="lazy" width="700" height="394"></figure>
+          <div class="card-body">
+            <span class="tag">拼接稿</span>
+            <h3>「据知情人士」式长文</h3>
+            <p>用模糊信源把互斥说法串成故事，段落之间逻辑跳跃。判断要点：能否指出具体的时间、地点与可核对的载体。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="54">👍 54</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旧图翻新" data-text="旧照片 裁剪 换标题 旧图翻新 张冠李戴">
+          <figure><img src="https://picsum.photos/seed/lulu999-c/700/394" alt="lulu999黑料旧图翻新案例中经过裁剪处理的历史照片对比" loading="lazy" width="700" height="394"></figure>
+          <div class="card-body">
+            <span class="tag">旧图翻新</span>
+            <h3>被裁掉上下文的老照片</h3>
+            <p>同一张图出现在多个毫不相关的语境里，最常见的手法就是裁掉边角水印和背景信息。判断要点：反向搜图。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="71">👍 71</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="营销号" data-text="标题党 情绪词 引流 营销号 夸张 流量">
+          <figure><img src="https://picsum.photos/seed/lulu999-d/700/394" alt="lulu999黑料营销号标题党用语与正文信息量对比" loading="lazy" width="700" height="394"></figure>
+          <div class="card-body">
+            <span class="tag">营销号</span>
+            <h3>标题比正文多十倍的料</h3>
+            <p>标题塞满情绪词，正文却只有一句「你怎么看」。判断要点：信息量是否支撑得起结论，是否引导站队与转发。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="43">👍 43</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="待核实" data-text="评论区 截图 二次传播 待核实 断章取义">
+          <figure><img src="https://picsum.photos/seed/lulu999-e/700/394" alt="lulu999黑料评论区截图被二次传播的路径示意" loading="lazy" width="700" height="394"></figure>
+          <div class="card-body">
+            <span class="tag">待核实</span>
+            <h3>没有上下文的评论截图</h3>
+            <p>单独一条评论被截出，无法判断是玩笑、反问还是转述。判断要点：找完整对话而非单帧截图。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="38">👍 38</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="拼接稿" data-text="时间线 矛盾 互相否定 拼接稿 逻辑冲突">
+          <figure><img src="https://picsum.photos/seed/lulu999-f/700/394" alt="lulu999黑料不同版本说法时间线互相冲突的对照表" loading="lazy" width="700" height="394"></figure>
+          <div class="card-body">
+            <span class="tag">拼接稿</span>
+            <h3>互相打架的两套时间线</h3>
+            <p>同一事件在不同版本里日期相差数月，却都被视为「实锤」。判断要点：把版本并排放，矛盾自己会浮出来。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="62">👍 62</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的卡片，换个关键词试试，例如「拼接」「旧图」「待核实」。</p>
+    </div>
+  </section>
+
+  <section id="verify" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How to Verify</span>
+        <h2>面对 lulu999黑料 的四步鉴别法</h2>
+        <p class="lead">不需要专业工具，只要养成固定顺序，就能过滤掉绝大部分噪音。以下方法同样适用于其他网络传闻。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">第一步</span>
+            <h3>找最早出处</h3>
+            <p>顺着转发链往回翻，直到找不到更早的来源。如果最早一条只有文字没有附件，信任度就应当下调。很多 lulu999黑料 说法在回溯三步之后就会断掉。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">第二步</span>
+            <h3>核对时间戳</h3>
+            <p>截图上的时间、帖文发布时间、图片文件信息三者是否一致。时间对不上，基本可以直接归入旧图翻新一类，不必再往下看。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">第三步</span>
+            <h3>反向搜图与关键词交叉</h3>
+            <p>把图片单独拿出来搜索，往往能找到完全不同语境的原始使用场景；再用关键词交叉比对，看是否存在多个互相矛盾却同样笃定的版本。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">第四步</span>
+            <h3>区分「质疑」与「结论」</h3>
+            <p>「有人提出疑问」和「已经确认事实」是两回事。看到 lulu999黑料 相关表述时，先确认它属于哪一种，再决定要不要参与讨论。</p>
+          </div>
+        </div>
+      </div>
+      <div class="note" style="margin-top:1.4rem">
+        <p>特别提醒：任何涉及个人隐私、身份信息的内容都不适合公开传播，即使传言为真，转发本身也可能构成侵扰。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 lulu999黑料 的常见问答</h2>
+        <p class="lead">把读者最常问的几个问题集中回答，避免被碎片信息带着走。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">这些传闻到底是真是假？</button>
+          <div class="faq-a"><p>目前公开可查的多数 lulu999黑料 说法都缺少独立佐证，属于无法证实的阶段。既不建议当作事实传播，也不适合据此对任何人作出判断。保留疑问本身，就是一种负责的态度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么营销号内容看起来那么详细？</button>
+          <div class="faq-a"><p>细节多不等于可信。拼接稿常见的做法是把真实的时间、地点与虚构的因果嫁接在一起，读者容易被具体名词说服。检验方式很简单：把每一处细节拆开，逐条问来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">看到疑似虚假内容该怎么办？</button>
+          <div class="faq-a"><p>优先不要转发；其次可以在评论中补充可核对的反证；如果涉及明显的诽谤或个人隐私泄露，可以通过平台举报渠道反馈。理性求证比情绪对骂更有用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">这个专题会持续更新吗？</button>
+          <div class="faq-a"><p>会。当出现新的可核对线索，或既有说法被证伪时，时间线与卡片都会同步调整，并保留修改记录，方便读者对照前后差异。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>网友讨论：把判断留在证据后面</h2>
+        <p class="lead">欢迎补充你看到过的 lulu999黑料 相关截图、时间点或者核实结果。评论只在本页展示，不会自动同步到其他平台。</p>
+      </div>
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:700;color:var(--brand-dark);display:block;margin-bottom:.4rem">写下你的看法</label>
+        <textarea id="commentInput" placeholder="例如：这条截图我在另一平台也见过，时间比这里早一周……"></textarea>
+        <div class="comment-actions">
+          <button class="btn btn-primary" id="commentSubmit" type="button">发表评论</button>
+          <button class="btn btn-ghost" id="copyLink" type="button" style="color:var(--brand-dark);border-color:var(--line)">复制本页链接</button>
+          <span style="font-size:.83rem;color:var(--ink-3)">请勿在评论中填写他人隐私信息</span>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>观察员小陈</b><time>2026-12-03</time><br>把两版时间线并排一看，日期差了快三个月，所谓实锤根本站不住。</div>
+          <div class="comment"><b>冷静吃瓜</b><time>2026-12-03</time><br>建议转发前都去做一次反向搜图，用不了半分钟，能省掉很多麻烦。</div>
+          <div class="comment"><b>资料整理者</b><time>2026-12-03</time><br>lulu999黑料 相关词条的来源标注做得比较细，至少能看出哪些是猜测。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>lulu999黑料</h3>
+        <p style="font-size:.9rem;margin:0">一个以证据顺序整理网络传闻的专题页，记录 lulu999黑料 相关说法的来源、时间与核实进度，倡导理性讨论。</p>
+      </div>
+      <div>
+        <h3>专题栏目</h3>
+        <ul>
+          <li><a href="#about">专题导读</a></li>
+          <li><a href="#timeline">传闻时间线</a></li>
+          <li><a href="#cases">传闻卡片</a></li>
+          <li><a href="#verify">鉴别方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#talk">网友讨论</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>不传播未证实指控</li>
+          <li>不公开个人隐私</li>
+          <li>转发前先反向搜图</li>
+          <li>保留疑问也是一种态度</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 lulu999黑料专题档案 · 内容仅供信息鉴别参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部" type="button">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">举报反馈</h3>
+    <p>如果你在本页发现涉及隐私泄露、人身攻击或明显虚假的信息线索，欢迎通过以下方式反馈。我们会核对来源后决定是否下架相关条目。</p>
+    <ul>
+      <li>注明具体卡片名称或段落位置</li>
+      <li>附上可核对的原始链接或时间点</li>
+      <li>说明你认为不妥的理由</li>
+    </ul>
+    <p style="font-size:.85rem;color:var(--ink-3)">反馈仅用于内容核实，不会公开提交者身份。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "lulu999黑料专题档案",
+  "alternateName": "lulu999黑料_网络传闻鉴别档案",
+  "url": "https://example.com/lulu999-heiliao",
+  "description": "梳理 lulu999黑料 相关网络传闻的时间线、来源标注与核实进度，提供吃瓜资讯鉴别方法。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "lulu999黑料专题组"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.dataset.count, 10);
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      btn.textContent = (liked ? '👍 ' : '👍 ') + n;
+      if(liked) showToast('已记录你的认可');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 卡片筛选（标签 + 搜索） */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filters = document.querySelectorAll('.filter');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+  var currentKw = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOk = !currentKw || text.indexOf(currentKw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  filters.forEach(function(f){
+    f.addEventListener('click', function(){
+      filters.forEach(function(x){ x.classList.remove('active'); });
+      f.classList.add('active');
+      currentCat = f.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKw = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentKw){
+      var shown = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(shown ? '找到 ' + shown + ' 条相关卡片' : '没有匹配，换个词试试');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  searchInput.addEventListener('input', function(){ if(searchInput.value === ''){ currentKw=''; applyFilter(); } });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var commentList = document.getElementById('commentList');
+  var commentInput = document.getElementById('commentInput');
+  document.getElementById('commentSubmit').addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){ showToast('请先写下内容'); commentInput.focus(); return; }
+    var div = document.createElement('div');
+    div.className = 'comment';
+    var b = document.createElement('b'); b.textContent = '本页读者';
+    var t = document.createElement('time'); t.textContent = '2026-12-03';
+    div.appendChild(b); div.appendChild(t);
+    div.appendChild(document.createElement('br'));
+    div.appendChild(document.createTextNode(val));
+    commentList.insertBefore(div, commentList.firstChild);
+    commentInput.value = '';
+    showToast('评论已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 举报反馈弹窗 */
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('contextmenu', function(e){ e.preventDefault(); openModal(); });
+  document.querySelector('footer .copy span:last-child').addEventListener('dblclick', openModal);
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
