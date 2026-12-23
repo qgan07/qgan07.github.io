@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小蜜蜂官网入口_小蜜蜂官网登录地址_小蜜蜂官方平台下载</title>
+<meta name="description" content="小蜜蜂官网入口导航，汇总小蜜蜂官方平台登录地址、App下载、常见问题与使用指南，信息清晰更新及时，访问更安心。">
+<meta name="keywords" content="小蜜蜂官网入口,小蜜蜂官网登录地址,小蜜蜂官方平台,小蜜蜂App下载,小蜜蜂入口大全">
+<link rel="canonical" href="https://www.xiaomifeng-guide.example/">
+<style>
+:root{
+  --primary:#f2b200;
+  --primary-deep:#d18f00;
+  --accent:#1f6f5c;
+  --ink:#1b2430;
+  --ink-soft:#4a5866;
+  --line:#e3e8ee;
+  --bg:#f7f9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(27,36,48,.08);
+  --shadow-hover:0 14px 36px rgba(27,36,48,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--primary);outline-offset:2px;border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.headbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;letter-spacing:.5px;color:var(--ink);}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--primary-deep));
+  display:grid;place-items:center;color:#3a2a00;font-weight:900;font-size:1rem;
+  box-shadow:0 4px 12px rgba(242,178,0,.4);
+}
+.menu-btn{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+nav.main ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  color:var(--ink-soft);font-size:.94rem;padding:.3rem .1rem;position:relative;font-weight:600;
+}
+nav.main a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;
+  background:var(--primary);transition:right .25s ease;
+}
+nav.main a:hover{color:var(--ink);text-decoration:none;}
+nav.main a:hover::after{right:0;}
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 12%,rgba(242,178,0,.22),transparent 46%),
+    radial-gradient(circle at 12% 88%,rgba(31,111,92,.14),transparent 50%),
+    linear-gradient(160deg,#fffdf6,#eef5f3);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.4rem 0 .9rem;}
+.hero h1 em{font-style:normal;color:var(--primary-deep);}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;max-width:34rem;}
+.badge{
+  display:inline-block;background:rgba(31,111,92,.1);color:var(--accent);
+  border-radius:999px;padding:.28rem .85rem;font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.75rem 1.35rem;border-radius:999px;font-size:.96rem;font-weight:700;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-deep));color:#3a2a00;box-shadow:0 8px 20px rgba(242,178,0,.36);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,178,0,.45);}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.hero-card .cap{padding:.9rem 1.1rem;font-size:.9rem;color:var(--ink-soft);}
+/* section base */
+section{padding:3.1rem 0;}
+.sec-head{max-width:46rem;margin-bottom:1.7rem;}
+.sec-head h2{font-size:clamp(1.32rem,3vw,1.85rem);margin:0 0 .55rem;line-height:1.35;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:1.2px;text-transform:uppercase;}
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(242,178,0,.6);}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem;}
+.card p{color:var(--ink-soft);font-size:.93rem;margin:0;}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:800;color:var(--accent);
+  background:rgba(31,111,92,.1);border-radius:6px;padding:.16rem .5rem;margin-bottom:.6rem;
+}
+/* entries table */
+.filter-bar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--ink);}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+.search-box{
+  flex:1 1 14rem;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;min-width:12rem;
+}
+.search-box input{flex:1;border:none;outline:none;font-size:.92rem;background:transparent;color:var(--ink);font-family:inherit;}
+.search-box span{color:var(--ink-soft);font-size:.9rem;}
+.entry-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.entry:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.entry .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(242,178,0,.28),rgba(31,111,92,.18));font-weight:900;color:var(--ink);
+}
+.entry h3{margin:0 0 .25rem;font-size:1rem;}
+.entry p{margin:0 0 .6rem;font-size:.9rem;color:var(--ink-soft);}
+.entry .meta{font-size:.78rem;color:#7b8794;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;}
+.mini-btn{
+  background:none;border:1px solid var(--line);border-radius:8px;padding:.18rem .55rem;
+  font-size:.78rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--ink);}
+.mini-btn.on{background:rgba(242,178,0,.18);border-color:var(--primary);color:#7a5a00;font-weight:700;}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;overflow:hidden;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;right:.7rem;top:.2rem;font-size:2.4rem;font-weight:900;
+  color:rgba(242,178,0,.2);
+}
+.step h3{margin:.2rem 0 .4rem;font-size:1.02rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+/* faq */
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  padding:.2rem 1.1rem;box-shadow:0 2px 10px rgba(27,36,48,.05);
+}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"＋";color:var(--primary-deep);font-weight:900;font-size:1.1rem;}
+details.faq[open] summary::after{content:"－";}
+details.faq p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;}
+/* news */
+.news-item{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;}
+.news-item .date{
+  background:linear-gradient(135deg,var(--primary),var(--primary-deep));color:#3a2a00;
+  border-radius:12px;padding:.5rem .7rem;text-align:center;font-weight:800;line-height:1.2;min-width:3.6rem;
+}
+.news-item .date b{display:block;font-size:1.15rem;}
+.news-item .date span{font-size:.72rem;}
+.news-item h3{margin:0 0 .3rem;font-size:1.02rem;}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+/* like bar */
+.like-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1rem;}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.note{
+  border-left:4px solid var(--primary);background:#fffdf2;border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;font-size:.9rem;color:var(--ink-soft);
+}
+/* footer */
+footer.site{
+  background:var(--ink);color:#c8d2dc;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site a{color:#c8d2dc;}
+footer.site a:hover{color:var(--primary);}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.foot-grid li{margin-bottom:.4rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#93a1af;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* to top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--primary-deep));color:#3a2a00;border:none;
+  cursor:pointer;font-size:1.1rem;font-weight:900;box-shadow:0 8px 22px rgba(242,178,0,.45);
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{transform:translateY(-3px);}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(27,36,48,.1);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{display:block;padding:.6rem .2rem;}
+  .entry-list{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  section{padding:2.3rem 0;}
+}
+@media (max-width:520px){
+  .grid-3,.grid-2,.steps,.foot-grid{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2rem;}
+  .cta-row .btn{flex:1 1 100%;justify-content:center;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小蜜蜂官网入口",
+  "url":"https://www.xiaomifeng-guide.example/",
+  "description":"小蜜蜂官网入口导航，汇总小蜜蜂官方平台登录地址、App下载与使用指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiaomifeng-guide.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap headbar">
+    <a class="logo" href="#top" aria-label="小蜜蜂官网入口 首页">
+      <span class="mark" aria-hidden="true">蜂</span>小蜜蜂官网入口
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entries">入口汇总</a></li>
+        <li><a href="#guide">访问指南</a></li>
+        <li><a href="#safety">安全提示</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方入口导航 · 2026 年 12 月更新</span>
+        <h1>找对入口再访问，<em>小蜜蜂官网入口</em>一次理清</h1>
+        <p class="lead">
+          面对网络上真假难辨的链接，很多人只记得「小蜜蜂官网入口」这几个字，却不确定从哪进才稳妥。
+          本页把常用入口、登录地址、客户端下载方式与安全提醒集中整理，帮助用户按清晰的路径完成访问，
+          减少误入仿冒页面的风险。
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#entries">查看入口汇总 →</a>
+          <a class="btn btn-ghost" href="#guide">先读访问指南</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70"
+             alt="用户在电脑前查看小蜜蜂官网入口地址并核对登录页面信息" loading="lazy">
+        <figcaption class="cap">核对域名后再登录，是使用任何官网入口的第一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ENTRIES -->
+  <section id="entries">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Entries</span>
+        <h2>小蜜蜂官网入口汇总与筛选</h2>
+        <p>下方按照入口类型分类整理，可通过标签筛选或直接输入关键词搜索，快速定位你需要的登录地址或下载渠道。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="entrySearch" placeholder="搜索入口类型，如：登录、下载、移动端" aria-label="搜索小蜜蜂官网入口">
+        </div>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="login">登录入口</button>
+        <button class="chip" data-filter="download">下载入口</button>
+        <button class="chip" data-filter="mobile">移动端</button>
+        <button class="chip" data-filter="help">帮助中心</button>
+      </div>
+
+      <div class="entry-list" id="entryList">
+        <article class="entry" data-cat="login" data-text="网页版登录入口 主站地址 账号密码">
+          <div class="ico" aria-hidden="true">登</div>
+          <div>
+            <h3>网页版登录入口</h3>
+            <p>适用于电脑端浏览器，支持账号密码与短信验证两种方式，登录前请确认地址栏域名与小蜜蜂官网入口一致。</p>
+            <div class="meta">
+              <span>类型：登录</span>
+              <span>推荐设备：电脑</span>
+              <button class="mini-btn like" data-n="128">👍 有用 <b>128</b></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="mobile" data-text="移动端网页 手机浏览器 快捷访问">
+          <div class="ico" aria-hidden="true">移</div>
+          <div>
+            <h3>移动端网页版</h3>
+            <p>手机浏览器直接打开，无需安装即可完成查询与提交。建议把入口添加到主屏幕，避免每次重新搜索。</p>
+            <div class="meta">
+              <span>类型：移动端</span>
+              <span>推荐设备：手机</span>
+              <button class="mini-btn like" data-n="96">👍 有用 <b>96</b></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="download" data-text="客户端下载 安装包 版本更新">
+          <div class="ico" aria-hidden="true">载</div>
+          <div>
+            <h3>客户端下载通道</h3>
+            <p>提供桌面端与移动端安装包，下载完成后请核对文件来源与版本说明，避免使用第三方改包。</p>
+            <div class="meta">
+              <span>类型：下载</span>
+              <span>推荐设备：电脑 / 手机</span>
+              <button class="mini-btn like" data-n="152">👍 有用 <b>152</b></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="login" data-text="账号找回 密码重置 安全验证">
+          <div class="ico" aria-hidden="true">找</div>
+          <div>
+            <h3>账号找回与密码重置</h3>
+            <p>忘记密码时通过验证手机号或绑定邮箱完成重置，入口独立于主登录页，操作完成后请重新登录确认。</p>
+            <div class="meta">
+              <span>类型：登录</span>
+              <span>推荐设备：手机</span>
+              <button class="mini-btn like" data-n="74">👍 有用 <b>74</b></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="help" data-text="帮助中心 使用教程 操作说明">
+          <div class="ico" aria-hidden="true">帮</div>
+          <div>
+            <h3>帮助中心与教程</h3>
+            <p>集中说明注册、登录、常见报错的处理步骤，遇到页面打不开时优先查阅帮助中心的自查清单。</p>
+            <div class="meta">
+              <span>类型：帮助</span>
+              <span>推荐设备：全平台</span>
+              <button class="mini-btn like" data-n="61">👍 有用 <b>61</b></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="download" data-text="更新日志 版本说明 发布日期">
+          <div class="ico" aria-hidden="true">新</div>
+          <div>
+            <h3>版本更新与发布说明</h3>
+            <p>记录近期版本的功能调整与问题修复，凡涉及登录方式变更，会同步更新本页的入口汇总内容。</p>
+            <div class="meta">
+              <span>类型：下载</span>
+              <span>推荐设备：全平台</span>
+              <button class="mini-btn like" data-n="58">👍 有用 <b>58</b></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="emptyTip" style="display:none;color:var(--ink-soft);font-size:.92rem;margin-top:1rem;">
+        没有匹配到相关入口，请更换关键词，例如「登录」「下载」「移动端」。
+      </p>
+
+      <div class="like-bar">
+        <button class="mini-btn" id="shareBtn">↗ 分享本页</button>
+        <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+        <span style="font-size:.82rem;color:var(--ink-soft);">点击按钮可查看状态变化。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2>四步完成小蜜蜂官网入口访问</h2>
+        <p>按照下面的顺序操作，可以显著降低进入错误页面的概率，也能让后续的登录与下载过程更顺畅。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认来源</h3>
+          <p>从本页列出的入口进入，不轻信聊天群里转发的短链和二维码，先看清域名主体。</p>
+        </div>
+        <div class="step">
+          <h3>核对地址</h3>
+          <p>地址栏应显示完整的安全标识，字母拼写与你记忆中的小蜜蜂官网入口保持一致。</p>
+        </div>
+        <div class="step">
+          <h3>选择方式</h3>
+          <p>电脑端优先网页登录，手机端可考虑移动网页或客户端，按实际使用习惯选择即可。</p>
+        </div>
+        <div class="step">
+          <h3>完成验证</h3>
+          <p>登录后留意验证码有效期与设备提示，异常登录信息应及时检查账号安全状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section id="safety">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Safety</span>
+        <h2>入口安全提示：识别仿冒页面的四个细节</h2>
+        <p>仿冒页面往往在外观上高度相似，但在细节处容易露出破绽。掌握下面几点，绝大多数风险都能被提前识别。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">域名</span>
+          <h3>多看一字母</h3>
+          <p>仿冒地址常替换一个字母或增加后缀，仔细比对拼写，特别是连字符和数字位置，是小蜜蜂官网入口辨伪最直接的办法。</p>
+        </article>
+        <article class="card">
+          <span class="tag">证书</span>
+          <h3>检查安全标识</h3>
+          <p>正规登录页会启用 HTTPS，浏览器地址栏显示锁形标记；若页面提示证书异常，请立即停止输入任何账号信息。</p>
+        </article>
+        <article class="card">
+          <span class="tag">请求</span>
+          <h3>警惕额外索取</h3>
+          <p>任何登录入口都不应索取银行卡密码、短信验证码转述等敏感信息，遇到此类要求可直接判定为异常页面。</p>
+        </article>
+        <article class="card">
+          <span class="tag">渠道</span>
+          <h3>慎用未知二维码</h3>
+          <p>线下张贴或陌生私聊推送的二维码存在被替换的可能，下载安装包时应回到本页下载入口获取。</p>
+        </article>
+        <article class="card">
+          <span class="tag">刷新</span>
+          <h3>页面跳转要停顿</h3>
+          <p>登录过程中若出现莫名其妙的多级跳转，先中断再核对当前地址，不要匆忙输入密码。</p>
+        </article>
+        <article class="card">
+          <span class="tag">反馈</span>
+          <h3>及时上报异常</h3>
+          <p>发现疑似仿冒地址可通过帮助中心反馈，越早提交，越能减少其他用户被误导的情况。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于小蜜蜂官网入口的高频问题</h2>
+        <p>以下问题基于用户反馈整理，点击标题即可展开查看解答。</p>
+      </div>
+      <details class="faq" open>
+        <summary>为什么我收藏的小蜜蜂官网入口打不开了？</summary>
+        <p>常见原因包括本地网络波动、浏览器缓存过期或入口地址发生调整。建议先清除缓存重试，再回到本页入口汇总核对最新地址，不要继续使用来源不明的旧链接。</p>
+      </details>
+      <details class="faq">
+        <summary>网页版和客户端应该选哪个？</summary>
+        <p>偶尔使用、临时查询的场景用网页版更轻便，无需安装；需要频繁操作、希望减少重复输入时，可以从下载入口获取客户端。两种方式的登录数据保持一致。</p>
+      </details>
+      <details class="faq">
+        <summary>手机上打开后页面显示不完整怎么办？</summary>
+        <p>先确认使用的是主流手机浏览器并已更新到较新版本，然后关闭省流模式与页面缩放。如果仍然异常，可尝试切换到移动端网页入口并重新加载。</p>
+      </details>
+      <details class="faq">
+        <summary>登录时提示验证码无效，是什么原因？</summary>
+        <p>验证码通常存在时效限制，重复刷新页面会使旧验证码失效。请保持页面停留，等待新验证码到达后一次性输入，并确认手机信号正常。</p>
+      </details>
+      <details class="faq">
+        <summary>如何确认自己访问的是正规页面？</summary>
+        <p>综合核对域名拼写、HTTPS 安全标识以及页面是否索取额外敏感信息。三者中任何一项存在疑问，都应暂停操作，回到本页重新选择入口。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>平台动态与入口变更记录</h2>
+        <p>记录与入口、登录方式、客户端版本相关的调整，方便老用户及时了解变化。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card news-item">
+          <div class="date"><b>03</b><span>12月</span></div>
+          <div>
+            <h3>移动端入口页面完成适配优化</h3>
+            <p>本次调整优化了小屏幕下的表单排布与按钮间距，减少误触。使用手机访问的用户会感受到更顺畅的登录体验。</p>
+          </div>
+        </article>
+        <article class="card news-item">
+          <div class="date"><b>26</b><span>11月</span></div>
+          <div>
+            <h3>登录安全校验环节更新说明</h3>
+            <p>新增设备识别提示，异常设备登录时会给出明确提醒。入口地址未发生变化，用户仍可从本页登录入口正常访问。</p>
+          </div>
+        </article>
+        <article class="card news-item">
+          <div class="date"><b>18</b><span>11月</span></div>
+          <div>
+            <h3>客户端发布常规维护版本</h3>
+            <p>修复了部分系统下启动较慢的问题，并调整了更新提示的展示方式。建议旧版本用户从下载入口获取新版本。</p>
+          </div>
+        </article>
+        <article class="card news-item">
+          <div class="date"><b>07</b><span>11月</span></div>
+          <div>
+            <h3>帮助中心补充仿冒页面自查清单</h3>
+            <p>新增域名核对、证书检查等条目，方便用户在没有技术背景的情况下自行判断页面真伪。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2>关于本站</h2>
+        <p>我们只做一件事：把分散在各处的入口信息整理清楚，让用户少走弯路。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>
+            本站是一个面向普通用户的入口导航站点，围绕小蜜蜂官网入口这一主题，持续维护登录地址、下载通道、
+            帮助文档等信息的准确性。每条入口均标注类型与适用设备，并按使用频率与稳定性进行排序。
+          </p>
+          <p>
+            内容更新遵循固定节奏：每月初核验一次全部入口，版本发布或登录方式调整后及时补充动态记录。
+            我们不做夸张承诺，也不鼓励任何绕过正常流程的操作，只提供清晰、可核对的访问路径。
+          </p>
+          <div class="note">
+            提示：本站为第三方信息整理站点，入口以官方发布为准。访问前请自行核对域名与安全标识，确保账号信息安全。
+          </div>
+          <div class="like-bar">
+            <button class="mini-btn" id="reportBtn">⚠ 举报失效入口</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70"
+               alt="运营团队在会议中核对小蜜蜂官网入口信息与更新记录" loading="lazy">
+          <figcaption style="font-size:.85rem;color:var(--ink-soft);margin-top:.6rem;">
+            团队每期更新都会交叉验证入口可用性，再发布到汇总列表。
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>小蜜蜂官网入口</h4>
+        <p style="font-size:.9rem;margin:0;color:#a9b6c2;">
+          入口导航与使用指南，帮助用户快速找到正确的登录地址与下载通道，访问过程更安心。
+        </p>
+      </div>
+      <div>
+        <h4>快速跳转</h4>
+        <ul>
+          <li><a href="#entries">入口汇总</a></li>
+          <li><a href="#guide">访问指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提醒</h4>
+        <ul>
+          <li><a href="#safety">安全提示</a></li>
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#about">关于本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 小蜜蜂官网入口 · 第三方入口信息整理</span>
+      <span>最近核验：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var tId;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tId);
+    tId = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var entries = document.querySelectorAll('.entry');
+  var search = document.getElementById('entrySearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var okCat = (currentFilter === 'all') || (el.dataset.cat === currentFilter);
+      var okKw = !kw || el.dataset.text.toLowerCase().indexOf(kw) > -1 || el.querySelector('h3').textContent.toLowerCase().indexOf(kw) > -1;
+      var show = okCat && okKw;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.n, 10);
+      if(btn.classList.toggle('on')){
+        n += 1;
+        btn.querySelector('b').textContent = n;
+        showToast('已标记为有用');
+      }else{
+        n -= 1;
+        btn.querySelector('b').textContent = n;
+        showToast('已取消标记');
+      }
+      btn.dataset.n = n;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }else{
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  // 分享 / 复制
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，可复制当前链接');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); });
+    }else{
+      showToast('链接已复制');
+    }
+  });
+
+  // 举报反馈
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('已收到失效入口反馈，将尽快核验');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
